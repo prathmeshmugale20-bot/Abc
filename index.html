@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ec">
+  <title>Gully Dash — The Great Street Chase!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="Gully Dash home">
+        <span class="brand-mark">🏃</span>
+        <span><strong>GULLY<span class="brand-orange">DASH</span></strong><small>THE GREAT STREET CHASE</small></span>
+      </a>
+      <div class="sidebar-label">YOUR PLAYGROUND</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="home"><span>🏠</span> Home</button>
+        <button class="nav-link" data-page="wardrobe"><span>👕</span> My wardrobe</button>
+        <button class="nav-link" data-page="shop"><span>🛍️</span> Character shop <i class="nav-dot"></i></button>
+        <button class="nav-link" data-page="leaderboard"><span>🏆</span> Leaderboard</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-note"><span>✨</span><strong>Every gully's a new adventure.</strong><small>Run, laugh, and dash your way home!</small></div>
+        <button class="sound-toggle" id="soundToggle"><span>🔊</span><span id="soundLabel">Sound on</span><span class="toggle-track"><i></i></span></button>
+        <button class="profile-mini" id="profileButton"><span class="avatar-mini">🧒🏽</span><span><strong id="sideName">Guest runner</strong><small id="sideCity">Add your neighborhood</small></span><span class="edit-icon">✎</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span>🏃</span><strong>GULLY<span> DASH</span></strong></div>
+        <div class="crumb"><span id="crumbIcon">☀️</span><span id="crumbText">A fresh day on the gully!</span></div>
+        <div class="top-actions">
+          <div class="network-pill"><span class="network-dot"></span><span id="networkText">Checking connection</span></div>
+          <button class="wallet-pill" id="walletButton" title="Open coin store"><span>🪙</span><strong id="coinBalance">0</strong><span class="plus">+</span></button>
+          <button class="auth-button" id="authButton">Sign in <span>→</span></button>
+        </div>
+      </header>
+
+      <section class="page active" id="page-home">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="eyebrow-spark">✦</span> NAMASTE, LITTLE LEGEND!</div><h1>Your gully is calling<span class="heading-dot">.</span></h1><p class="welcome-copy">The pani puri is ready. The police whistle is not. <b>Ready, set, DASH!</b></p></div>
+          <button class="daily-pill" id="dailyButton"><span>🎁</span><span><strong>Daily surprise</strong><small>Tap to collect!</small></span><i>›</i></button>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-sun"></div><div class="hero-cloud cloud-one"></div><div class="hero-cloud cloud-two"></div>
+          <div class="hero-copy"><div class="hero-tag"><span>🌶️</span> A LITTLE SPICY. A LOT OF FUN.</div><h2>The great<br><em>gully chase!</em></h2><p>Dash through colorful streets, scoop up coins & stay one step ahead of Inspector Whistle.</p><button class="play-button" id="playButton"><span class="play-triangle">▶</span> PLAY NOW <span class="play-arrow">→</span></button><div class="hero-meta"><span>↔️ 3 lanes</span><span>✦ Endless fun</span><span>🪙 Big rewards</span></div></div>
+          <div class="hero-art" aria-label="Cartoon runner dashing through an Indian street">
+            <div class="art-skyline"><span class="kite">🪁</span><span class="bird">✦</span><div class="building build-a"><i></i><i></i><i></i></div><div class="building build-b"><i></i><i></i></div><div class="building build-c"><i></i><i></i><i></i></div><div class="shop-awning">चाय &amp; चाट</div></div>
+            <div class="art-road"><div class="road-stripe"></div><div class="road-stripe"></div></div>
+            <div class="market-cart">🥭</div><div class="runner-art"><span>🧒🏽</span><i>💨</i></div><div class="cop-art">👮🏽</div><div class="coin-art coin-a">🪙</div><div class="coin-art coin-b">🪙</div>
+            <div class="hero-speech">Catch me if you can! <span>😜</span></div>
+          </div>
+          <div class="hero-confetti confetti-a">✦</div><div class="hero-confetti confetti-b">●</div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon stat-purple">🏅</span><span><small>PERSONAL BEST</small><strong id="bestScore">0 <i>pts</i></strong></span><span class="stat-decoration">✦</span></article>
+          <article class="stat-card"><span class="stat-icon stat-yellow">🪙</span><span><small>COIN WALLET</small><strong id="homeCoins">0 <i>coins</i></strong></span><button class="stat-link" data-page="shop">Earn more →</button></article>
+          <article class="stat-card"><span class="stat-icon stat-green">📍</span><span><small>YOUR NEIGHBORHOOD</small><strong id="homeArea">Set your area</strong></span><button class="stat-link" id="setAreaButton">Edit →</button></article>
+        </div>
+
+        <div class="section-heading"><div><h3>Today's little adventures <span>✦</span></h3><p>Pick your next bit of gully mischief.</p></div><button class="text-button" data-page="shop">See everything <span>→</span></button></div>
+        <div class="adventure-grid">
+          <button class="adventure-card outfit-card" data-page="wardrobe"><span class="adventure-emoji">🧢</span><span class="adventure-text"><strong>Dress for the dash</strong><small>Mix, match, make it you</small><i>OPEN WARDROBE →</i></span><span class="adventure-arrow">↗</span></button>
+          <button class="adventure-card leaderboard-card" data-page="leaderboard"><span class="adventure-emoji">🏆</span><span class="adventure-text"><strong>Who's top of the gully?</strong><small>Race your neighborhood</small><i>CHECK THE RANKS →</i></span><span class="adventure-arrow">↗</span></button>
+        </div>
+        <div class="bottom-banner" id="homeBanner"><span class="banner-star">✦</span><div id="homePromoMessage"><strong>Good things grow when we're connected!</strong><small>Connect to get free coin surprises, bonus revives & neighborhood scores.</small></div><button id="bannerConnect">TURN ON DATA <span>→</span></button><div class="ad-inline-slot hidden" id="homeAdSlot" data-ad-providers="Adsterra,Monetag">AD BANNER SLOT <small>Adsterra / Monetag · demo placeholder</small></div><span class="banner-cloud">☁</span></div>
+      </section>
+
+      <section class="page" id="page-wardrobe">
+        <div class="page-header"><div><div class="eyebrow">YOUR VERY OWN LOOK</div><h1>Dress for the dash<span class="heading-dot">!</span></h1><p>Mix, match, and make the gully runway yours.</p></div><div class="wardrobe-coins">🪙 <strong id="wardrobeCoins">0</strong></div></div>
+        <div class="wardrobe-layout">
+          <div class="avatar-stage">          <div class="avatar-sparkle sparkle-one">✦</div><div class="avatar-sparkle sparkle-two">✦</div><div class="avatar-display" id="avatarDisplay"><span class="avatar-hat" id="avatarHat"></span><span class="avatar-face" id="avatarFace">🧒🏽</span><span class="avatar-outfit" id="avatarOutfit">👕</span><span class="avatar-bottom" id="avatarBottom">🩳</span><span class="avatar-extra" id="avatarExtra"></span><span class="avatar-shoes" id="avatarShoes">👟</span></div><div class="avatar-name" id="avatarName">Gully superstar</div><div class="avatar-subtitle">READY FOR THE RUNWAY ✨</div><div class="base-picker"><button class="base-choice active" data-base="boy">🧒 Boy</button><button class="base-choice" data-base="girl">👧 Girl</button></div></div>
+          <div class="wardrobe-panel"><div class="wardrobe-tabs"><button class="wardrobe-tab active" data-category="tops">👕 Tops</button><button class="wardrobe-tab" data-category="headwear">🧢 Hats</button><button class="wardrobe-tab" data-category="bottoms">👖 Bottoms</button><button class="wardrobe-tab" data-category="shoes">👟 Shoes</button><button class="wardrobe-tab" data-category="extras">✨ Extras</button></div><div class="wardrobe-items" id="wardrobeItems"></div><div class="wardrobe-tip">💡 <span>Festive fits make every run feel like a celebration!</span></div></div>
+        </div>
+        <div class="section-heading shop-subheading"><div><h3>Meet the neighborhood crew <span>💛</span></h3><p>Original characters with gully-sized personalities.</p></div><button class="text-button" data-page="shop">Visit character shop →</button></div>
+        <div class="mini-character-row" id="miniCharacters"></div>
+      </section>
+
+      <section class="page" id="page-shop">
+        <div class="page-header"><div><div class="eyebrow">THE GULLY'S GOT STYLE</div><h1>The character shop<span class="heading-dot">!</span></h1><p>Collect your favorite original neighborhood legends.</p></div><div class="wardrobe-coins">🪙 <strong id="shopCoins">0</strong> <button class="tiny-plus" id="shopCoinPlus">+</button></div></div>
+        <div class="shop-feature"><div class="shop-feature-icon">🎪</div><div><strong>Fresh faces, big adventures!</strong><small>Pick a pal to dash with. Every character is one of a kind.</small></div><span class="shop-feature-sparkle">✦</span></div>
+        <div class="character-grid" id="characterGrid"></div>
+        <div class="coin-store"><div class="coin-store-title"><span>🪙</span><div><h3>Need a few more coins?</h3><p>Earn them on the track, or grab a little bundle.</p></div></div><div class="coin-packs"><button class="coin-pack" data-pack="250"><span>🪙</span><strong>250</strong><small>COIN POCKET</small><b>₹29</b></button><button class="coin-pack popular-pack" data-pack="750"><i>MOST LOVED</i><span>🪙🪙</span><strong>750</strong><small>COIN HANDFUL</small><b>₹69</b></button><button class="coin-pack" data-pack="1800"><span>🪙🪙🪙</span><strong>1,800</strong><small>COIN TREASURE</small><b>₹129</b></button></div><button class="reward-coins" id="rewardCoins">🎬 Watch a rewarded ad for 40 bonus coins</button><div class="payment-note">🔒 Checkout is a demo placeholder. No payment will be taken.</div></div>
+      </section>
+
+      <section class="page" id="page-leaderboard">
+        <div class="page-header"><div><div class="eyebrow">THE GULLY'S FRIENDLY RACE</div><h1>Top of the gully<span class="heading-dot">.</span></h1><p>Big cheers for every runner, everywhere.</p></div><div class="rank-trophy">🏆</div></div>
+        <div class="leaderboard-card-main"><div class="leaderboard-tabs"><button class="leaderboard-tab active" data-board="global">🌎 Global top players</button><button class="leaderboard-tab" data-board="local">📍 My neighborhood</button></div><div class="leaderboard-location" id="leaderboardLocation">The whole wide world, one dash at a time!</div><div class="leaderboard-list" id="leaderboardList"></div>        <div class="leaderboard-foot">✨ Sample leaderboard preview · live ranks need a game server.</div></div>
+        <div class="local-promo"><span>📡</span><div><strong>Your neighborhood's waiting!</strong><small>Connect for online bonuses. Nearby rank syncing needs a game server.</small></div><button id="leaderConnect">CONNECT TO DATA →</button></div>
+      </section>
+
+      <footer class="footer"><span>Made with <b>💛</b> for little legends everywhere.</span><span>GULLY DASH <i>•</i> THE GREAT STREET CHASE</span></footer>
+    </main>
+  </div>
+
+  <div class="game-screen" id="gameScreen" aria-hidden="true">
+    <div class="game-top"><button class="game-back" id="exitGame">✕ <span>Quit run</span></button><div class="game-stat"><span>🏆</span><strong id="runScore">0</strong><small>SCORE</small></div><div class="game-stat"><span>🪙</span><strong id="runCoins">0</strong><small>COINS</small></div><button class="pause-button" id="pauseButton" aria-label="Pause">Ⅱ</button></div>
+    <canvas id="gameCanvas" aria-label="Endless runner game"></canvas>
+    <div class="game-hud"><div class="powerup-pill hidden" id="powerupPill">⚡ <span>POWER UP</span> <b id="powerupTimer">0</b></div><div class="controls-hint">← → CHANGE LANES <span>•</span> ↑ JUMP <span>•</span> ↓ SLIDE</div></div>
+    <div class="game-overlay" id="introOverlay"><div class="intro-card"><div class="intro-emoji">🚔 💨 🏃</div><div class="eyebrow">THE GREAT GULLY CHASE</div><h2>Looks like trouble<br>found your gully!</h2><p>Sneak past the lock-up, then dash! Inspector Whistle's right behind you.</p><button class="play-button" id="startRun">CUE THE CHASE! <span class="play-arrow">→</span></button><small>Arrow keys or swipe to move · Space to jump</small></div></div>
+    <div class="game-overlay hidden" id="pauseOverlay"><div class="result-card pause-card"><div class="result-emoji">⏸️</div><div class="eyebrow">TAKE YOUR TIME</div><h2>Dash on pause!</h2><p>Inspector Whistle can wait a minute.</p><button class="play-button" id="resumeRun">BACK TO THE DASH! <span class="play-arrow">→</span></button><button class="secondary-button" id="pauseQuit">Head back home</button></div></div>
+    <div class="game-overlay hidden" id="caughtOverlay"><div class="result-card caught-card"><div class="result-emoji" id="caughtEmoji">😵‍💫</div><div class="eyebrow">INSPECTOR WHISTLE CAUGHT UP!</div><h2 id="caughtTitle">What a dash!</h2><p id="caughtDescription">That was a mighty fine run.</p><div class="run-summary"><span>🏆 <strong id="finalScore">0</strong><small>POINTS</small></span><span>🪙 <strong id="finalCoins">0</strong><small>COINS SCOOPED</small></span></div><div class="revive-box" id="reviveBox"><div class="revive-header"><span>💛</span><span><strong>One more chance?</strong><small id="revivesLeft">2 revives left this run</small></span><span class="revive-count" id="reviveCount">2/2</span></div><button class="revive-button" id="reviveButton">▶ WATCH A 15-SECOND AD &amp; REVIVE</button><small class="revive-foot" id="reviveFoot">Clear the track &amp; get a 3-second head start!</small></div><div class="offline-prompt hidden" id="offlinePrompt">📡 Turn on your internet data for free revives &amp; bonus boosters!</div><button class="play-button" id="runAgain">DASH AGAIN! <span class="play-arrow">→</span></button><button class="secondary-button" id="homeFromGame">Head back home</button></div></div>
+    <div class="game-ad-banner hidden" id="gameAdBanner"><span id="gameBannerIcon">☀️</span><div id="gamePromoMessage"><strong>A brighter dash starts online!</strong><small>Free revives, bonus coins &amp; local ranks await.</small></div><button id="gameBannerConnect">TURN ON DATA →</button><div class="ad-inline-slot hidden" id="gameAdSlot" data-ad-providers="Adsterra,Monetag">BANNER SLOT <small>Adsterra / Monetag · demo placeholder</small></div><i class="ad-label" id="gameAdLabel">PROMO</i></div>
+    <div id="adSlot" class="ad-slot" aria-label="Placeholder for rewarded ad scripts" data-ad-providers="Adsterra,Monetag" hidden><!-- Placeholder container: integrate a compliant Adsterra/Monetag rewarded-ad SDK here. --></div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <div class="modal-emoji" id="modalEmoji">✨</div><div class="eyebrow" id="modalEyebrow">YOUR GULLY PROFILE</div><h2 id="modalTitle">Welcome to the gully!</h2><p class="modal-description" id="modalDescription">Make a profile to save your adventures and neighborhood score.</p>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="game.js"></script>
+</body>
+</html>
